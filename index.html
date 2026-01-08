@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа №4</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <main>
+            <section class="calendar-section">
+                <div class="calendar-header">
+                    <button id="prev-month" class="nav-btn">&larr;</button>
+                    <h2 id="current-month-year">Январь 2026</h2>
+                    <button id="next-month" class="nav-btn">&rarr;</button>
+                </div>
+                
+                <div class="calendar-controls">
+                    <button id="today-btn" class="control-btn">Сегодня</button>
+                    <button id="clear-all-btn" class="control-btn">Очистить все</button>
+                </div>
+                
+                <div class="calendar">
+                    <div class="weekdays">
+                        <div class="weekday">Пн</div>
+                        <div class="weekday">Вт</div>
+                        <div class="weekday">Ср</div>
+                        <div class="weekday">Чт</div>
+                        <div class="weekday">Пт</div>
+                        <div class="weekday">Сб</div>
+                        <div class="weekday">Вс</div>
+                    </div>
+                    <div id="calendar-grid" class="calendar-grid">
+                    </div>
+                </div>
+            </section>
+            
+            <section class="tasks-section">
+                <h3 id="selected-date">Выберите дату</h3>
+                <div id="tasks-container">
+                    <p class="no-tasks">Выберите дату в календаре для просмотра и управления задачами</p>
+                </div>
+                
+                <div class="add-task-form">
+                    <h4>Добавить задачу</h4>
+                    <input type="text" id="task-input" placeholder="Введите описание задачи...">
+                    <button id="add-task-btn" disabled>Добавить</button>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Выполнил студент группы ИТ-123 Куликов К.А.</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
